@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Search -->
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search location...">
+    <button id="searchBtn">Search</button>
+  </div>
+
+  <!-- Dashboard -->
+  <div class="dashboard">
+
+    <!-- Left Big Card -->
+    <div class="card large">
+      <h1 id="day">MONDAY</h1>
+      <p id="date">April 19</p>
+      <h2 id="temp">18°C</h2>
+      <p id="condition">Partly Cloudy</p>
+      <img id="icon" />
+    </div>
+
+    <!-- Right Small Cards -->
+    <div class="side-cards">
+      <div class="card small">
+        <h3>Today</h3>
+        <h2 id="todayTemp">21°C</h2>
+        <p id="todayCond">Partly Cloudy</p>
+      </div>
+
+      <div class="card small">
+        <h3>Tomorrow</h3>
+        <h2 id="tomorrowTemp">24°C</h2>
+        <p id="tomorrowCond">Sunny</p>
+      </div>
+    </div>
+
+    <!-- Time Based -->
+    <div class="row">
+      <div class="card mid">
+        <h3>Morning</h3>
+        <h2>22°C</h2>
+        <p>Light Rain</p>
+      </div>
+      <div class="card mid">
+        <h3>Afternoon</h3>
+        <h2>24°C</h2>
+        <p>Thunderstorm</p>
+      </div>
+      <div class="card mid">
+        <h3>Evening</h3>
+        <h2>19°C</h2>
+        <p>Partly Cloudy</p>
+      </div>
+    </div>
+
+    <!-- Weekly -->
+    <div class="row">
+      <div class="card week">Sat<br>21°C</div>
+      <div class="card week">Sun<br>21°C</div>
+      <div class="card week">Mon<br>25°C</div>
+      <div class="card week">Tue<br>26°C</div>
+      <div class="card week">Wed<br>22°C</div>
+      <div class="card week">Thu<br>19°C</div>
+      <div class="card week">Fri<br>18°C</div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

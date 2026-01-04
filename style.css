@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #5fa9dd, #8ac6f2);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  color: white;
+}
+
+/* Search */
+.search-bar {
+  margin-bottom: 25px;
+}
+
+.search-bar input {
+  padding: 12px;
+  width: 260px;
+  border-radius: 10px;
+  border: none;
+}
+
+.search-bar button {
+  padding: 12px 18px;
+  margin-left: 8px;
+  border-radius: 10px;
+  border: none;
+  background: #0066cc;
+  color: white;
+  cursor: pointer;
+}
+
+/* Dashboard */
+.dashboard {
+  width: 1100px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.large {
+  height: 280px;
+}
+
+.large h1 {
+  font-size: 36px;
+}
+
+.large h2 {
+  font-size: 52px;
+}
+
+.large img {
+  width: 100px;
+  margin-top: 10px;
+}
+
+.side-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.small {
+  height: 130px;
+}
+
+.row {
+  grid-column: span 2;
+  display: flex;
+  gap: 15px;
+}
+
+.mid {
+  flex: 1;
+  text-align: center;
+}
+
+.week {
+  flex: 1;
+  text-align: center;
+  font-size: 14px;
+}
